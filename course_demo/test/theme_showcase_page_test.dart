@@ -9,8 +9,14 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('当前皮肤：浅色商务风'), findsOneWidget);
+    expect(find.text('切换到深色科技风'), findsOneWidget);
     await tester.tap(find.text('切换到深色科技风'));
     await tester.pumpAndSettle();
     expect(find.text('当前皮肤：深色科技风'), findsOneWidget);
+    expect(find.text('切换到浅色商务风'), findsOneWidget);
+    await tester.tap(find.text('切换到浅色商务风'));
+    await tester.pumpAndSettle();
+    expect(find.text('当前皮肤：浅色商务风'), findsOneWidget);
+    expect(find.text('切换到深色科技风'), findsOneWidget);
   });
 }

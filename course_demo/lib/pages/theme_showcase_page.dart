@@ -8,6 +8,8 @@ class ThemeShowcasePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final buttonLabel =
+        controller.isDark ? '切换到浅色商务风' : '切换到深色科技风';
     return Scaffold(
       appBar: AppBar(title: const Text('主题系统与皮肤')),
       body: Padding(
@@ -18,8 +20,8 @@ class ThemeShowcasePage extends StatelessWidget {
             Text('当前皮肤：${controller.skinName}'),
             const SizedBox(height: 16),
             ElevatedButton(
-              onPressed: controller.useDarkSkin,
-              child: const Text('切换到深色科技风'),
+              onPressed: controller.toggleSkin,
+              child: Text(buttonLabel),
             ),
           ],
         ),

@@ -8,7 +8,6 @@ class CourseHomePage extends StatelessWidget {
   static const lessons = <Lesson>[
     Lesson(title: '阶段 0A · 样式基础元素', route: '/foundations'),
     Lesson(title: '主题系统与皮肤', route: '/themes'),
-    Lesson(title: '阶段 5 · 完整 Demo 实战', route: '/theme-demo'),
   ];
 
   @override
@@ -17,7 +16,14 @@ class CourseHomePage extends StatelessWidget {
       appBar: AppBar(title: const Text('Flutter 美化与主题课程')),
       body: ListView(
         padding: const EdgeInsets.all(16),
-        children: lessons.map((lesson) => LessonCard(lesson: lesson)).toList(),
+        children: lessons
+            .map((lesson) => LessonCard(
+                  lesson: lesson,
+                  onTap: lesson.route == '/themes'
+                      ? () => Navigator.of(context).pushNamed(lesson.route)
+                      : null,
+                ))
+            .toList(),
       ),
     );
   }

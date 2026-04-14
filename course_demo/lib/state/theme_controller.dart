@@ -1,19 +1,24 @@
 import 'package:flutter/material.dart';
 
-class ThemeController extends ChangeNotifier {
-  ThemeMode mode = ThemeMode.light;
-  String skinName = '浅色商务风';
+enum AppSkin {
+  businessLight,
+  techDark,
+}
 
-  bool get isDark => mode == ThemeMode.dark;
+class ThemeController extends ChangeNotifier {
+  AppSkin _skin = AppSkin.businessLight;
+
+  AppSkin get skin => _skin;
+
+  bool get isDark => _skin == AppSkin.techDark;
+
+  String get skinName =>
+      _skin == AppSkin.businessLight ? '浅色商务风' : '深色科技风';
+
+  ThemeMode get themeMode => isDark ? ThemeMode.dark : ThemeMode.light;
 
   void toggleSkin() {
-    if (isDark) {
-      mode = ThemeMode.light;
-      skinName = '浅色商务风';
-    } else {
-      mode = ThemeMode.dark;
-      skinName = '深色科技风';
-    }
+    _skin = isDark ? AppSkin.businessLight : AppSkin.techDark;
     notifyListeners();
   }
 }

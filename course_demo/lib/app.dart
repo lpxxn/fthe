@@ -22,9 +22,9 @@ class _CourseAppState extends State<CourseApp> {
       animation: controller,
       builder: (context, _) {
         return MaterialApp(
-          theme: AppThemes.light(),
-          darkTheme: AppThemes.dark(),
-          themeMode: controller.mode,
+          theme: AppThemes.businessLight(),
+          darkTheme: AppThemes.techDark(),
+          themeMode: controller.themeMode,
           routes: {
             '/': (_) => const CourseHomePage(),
             '/foundations': (_) => const FoundationShowcasePage(),

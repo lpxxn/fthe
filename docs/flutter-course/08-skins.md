@@ -94,7 +94,7 @@ class SkinController extends ChangeNotifier {
 MaterialApp(
   theme: controller.current.light,
   darkTheme: controller.current.dark,
-  themeMode: controller.mode,
+  themeMode: controller.themeMode,
 )
 ~~~
 

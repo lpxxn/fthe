@@ -9,7 +9,10 @@ class LessonCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      child: ListTile(title: Text(lesson.title)),
+      child: ListTile(
+        title: Text(lesson.title),
+        onTap: () => Navigator.of(context).pushNamed(lesson.route),
+      ),
     );
   }
 }

@@ -17,6 +17,12 @@ class _CourseAppState extends State<CourseApp> {
   final controller = ThemeController();
 
   @override
+  void dispose() {
+    controller.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return AnimatedBuilder(
       animation: controller,

@@ -1,0 +1,23 @@
+import 'package:flutter/material.dart';
+import '../models/lesson.dart';
+import '../widgets/lesson_card.dart';
+
+class CourseHomePage extends StatelessWidget {
+  const CourseHomePage({super.key});
+
+  static const lessons = <Lesson>[
+    Lesson(title: '阶段 0A · 样式基础元素', route: '/foundations'),
+    Lesson(title: '阶段 5 · 完整 Demo 实战', route: '/theme-demo'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Flutter 美化与主题课程')),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: lessons.map((lesson) => LessonCard(lesson: lesson)).toList(),
+      ),
+    );
+  }
+}

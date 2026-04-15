@@ -11,8 +11,8 @@ void main() {
     expect(find.text('常用组件包'), findsOneWidget);
     expect(find.text('Dribbble'), findsOneWidget);
     expect(find.text('学习路径'), findsOneWidget);
-    expect(find.text('• 官方文档打基础'), findsOneWidget);
-    expect(find.text('• 整理常用组件包清单'), findsOneWidget);
-    expect(find.text('• 从社区灵感提炼为主题/组件规范'), findsOneWidget);
+    expect(find.text('• 先用官方文档打好 Widget、布局和主题基础。'), findsOneWidget);
+    expect(find.text('• 再整理 3～5 个常用组件包，形成自己的项目脚手架清单。'), findsOneWidget);
+    expect(find.text('• 最后从 Dribbble 等社区提炼风格关键词，把灵感转换成主题与组件规范。'), findsOneWidget);
   });
 }

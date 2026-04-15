@@ -10,13 +10,11 @@ void main() {
     expect(find.text('Flutter 美化与主题课程'), findsOneWidget);
     expect(find.text('阶段 0A · 样式基础元素'), findsOneWidget);
     expect(find.text('掌握颜色、间距、圆角和基础组件装饰。'), findsOneWidget);
-    expect(find.text('常见控件美化'), findsOneWidget);
-    expect(find.text('打磨按钮、输入框与列表类组件的视觉体验。'), findsOneWidget);
     expect(find.text('主题系统与皮肤'), findsOneWidget);
     expect(find.text('建立主题体系，并在多套皮肤之间切换。'), findsOneWidget);
     expect(find.text('开源资源与灵感'), findsOneWidget);
     expect(find.text('整理组件包、设计灵感和学习路径。'), findsOneWidget);
-    expect(find.byIcon(Icons.chevron_right), findsNWidgets(4));
+    expect(find.byIcon(Icons.chevron_right), findsNWidgets(3));
   });
 
   testWidgets('course home navigates to lesson routes from every card',

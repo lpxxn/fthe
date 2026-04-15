@@ -12,11 +12,6 @@ class CourseHomePage extends StatelessWidget {
       route: '/foundations',
     ),
     Lesson(
-      title: '常见控件美化',
-      description: '打磨按钮、输入框与列表类组件的视觉体验。',
-      route: '/components',
-    ),
-    Lesson(
       title: '主题系统与皮肤',
       description: '建立主题体系，并在多套皮肤之间切换。',
       route: '/themes',

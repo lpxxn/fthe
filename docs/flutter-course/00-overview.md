@@ -11,3 +11,13 @@
 - `course_demo/lib/pages/components_showcase_page.dart`
 - `course_demo/lib/pages/theme_showcase_page.dart`
 - `course_demo/lib/pages/resources_page.dart`
+
+## 运行方式
+- 运行说明文档：`course_demo/README.md`
+- 启动命令：
+
+```bash
+cd /Users/lipeng/go/src/github.com/lpxxn/flutter-demo/fthe/course_demo
+flutter pub get
+flutter run
+```

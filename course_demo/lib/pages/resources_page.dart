@@ -38,8 +38,9 @@ class ResourcesPage extends StatelessWidget {
           _ResourceSection(
             title: '学习路径',
             items: [
-              '从布局与主题开始，练习拆解组件。',
-              '完成一个小页面后，复盘抽象可复用样式。',
+              '官方文档打基础',
+              '整理常用组件包清单',
+              '从社区灵感提炼为主题/组件规范',
             ],
           ),
         ],

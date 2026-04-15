@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'pages/components_showcase_page.dart';
 import 'pages/course_home_page.dart';
 import 'pages/foundation_showcase_page.dart';
+import 'pages/resources_page.dart';
 import 'pages/theme_showcase_page.dart';
 import 'state/theme_controller.dart';
 import 'theme/app_themes.dart';
@@ -35,6 +36,7 @@ class _CourseAppState extends State<CourseApp> {
             '/': (_) => const CourseHomePage(),
             '/foundations': (_) => const FoundationShowcasePage(),
             '/components': (_) => const ComponentsShowcasePage(),
+            '/resources': (_) => const ResourcesPage(),
             '/themes': (_) => ThemeShowcasePage(controller: controller),
           },
           initialRoute: '/',

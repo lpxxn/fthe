@@ -2,17 +2,18 @@ import 'package:flutter/material.dart';
 import '../models/lesson.dart';
 
 class LessonCard extends StatelessWidget {
-  const LessonCard({super.key, required this.lesson, this.onTap});
+  const LessonCard({super.key, required this.lesson});
 
   final Lesson lesson;
-  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
     return Card(
       child: ListTile(
         title: Text(lesson.title),
-        onTap: onTap,
+        subtitle: Text(lesson.description),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.pushNamed(context, lesson.route),
       ),
     );
   }

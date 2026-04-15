@@ -1,6 +1,11 @@
 class Lesson {
-  const Lesson({required this.title, required this.route});
+  const Lesson({
+    required this.title,
+    required this.description,
+    required this.route,
+  });
 
   final String title;
+  final String description;
   final String route;
 }

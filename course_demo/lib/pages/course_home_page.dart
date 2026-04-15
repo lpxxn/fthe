@@ -8,18 +8,23 @@ class CourseHomePage extends StatelessWidget {
   static const lessons = <Lesson>[
     Lesson(
       title: '阶段 0A · 样式基础元素',
-      description: '掌握颜色、间距、圆角和基础组件装饰。',
       route: '/foundations',
+      description: '先掌握颜色、间距、圆角、阴影和文字层级。',
+    ),
+    Lesson(
+      title: '常见控件美化',
+      route: '/components',
+      description: '集中练按钮、输入框、卡片和导航元素。',
     ),
     Lesson(
       title: '主题系统与皮肤',
-      description: '建立主题体系，并在多套皮肤之间切换。',
       route: '/themes',
+      description: '学习 ThemeData、ColorScheme 和多皮肤切换。',
     ),
     Lesson(
       title: '开源资源与灵感',
-      description: '整理组件包、设计灵感和学习路径。',
       route: '/resources',
+      description: '整理组件包、设计灵感和学习路径。',
     ),
   ];
 
@@ -27,11 +32,9 @@ class CourseHomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Flutter 美化与主题课程')),
-      body: ListView.separated(
+      body: ListView(
         padding: const EdgeInsets.all(16),
-        itemBuilder: (context, index) => LessonCard(lesson: lessons[index]),
-        separatorBuilder: (context, index) => const SizedBox(height: 12),
-        itemCount: lessons.length,
+        children: lessons.map((lesson) => LessonCard(lesson: lesson)).toList(),
       ),
     );
   }

@@ -1,13 +1,13 @@
-# 00 课程总览
+# Flutter 美化与主题课程总览
 
-本阶段聚焦 Flutter 美化的基础能力，从最小样式元素开始，逐步过渡到组件组合与页面布局。
+## 学习顺序
+1. 基础美化阶段
+2. 常见控件美化
+3. 主题系统与皮肤
+4. 开源资源与灵感
 
-## 章节结构
-- 0A 样式基础元素：颜色、间距、圆角、阴影、文字层级
-- 0B Container 与装饰：BoxDecoration 的基础用法
-- 0C 文字与图标层级：建立主次信息的视觉秩序
-- 0D 按钮与输入框美化：常用交互组件的视觉统一
-- 0E 列表、卡片与布局组合：用布局组件组织页面模块
-
-## 使用方式
-每节包含学习目标、最小示例与练习建议。先跟着示例做出可见效果，再完成练习并对比差异。
+## 配套 Demo
+- `course_demo/lib/pages/foundation_showcase_page.dart`
+- `course_demo/lib/pages/components_showcase_page.dart`
+- `course_demo/lib/pages/theme_showcase_page.dart`
+- `course_demo/lib/pages/resources_page.dart`

@@ -10,5 +10,7 @@ void main() {
     expect(find.text('Flutter 官方文档'), findsOneWidget);
     expect(find.text('常用组件包'), findsOneWidget);
     expect(find.text('Dribbble'), findsOneWidget);
+    expect(find.text('学习路径'), findsOneWidget);
+    expect(find.text('• 从布局与主题开始，练习拆解组件。'), findsOneWidget);
   });
 }

@@ -34,6 +34,14 @@ class ResourcesPage extends StatelessWidget {
               '收藏配色、卡片层级和按钮状态，再回到 Flutter 中拆成主题与组件。',
             ],
           ),
+          SizedBox(height: 16),
+          _ResourceSection(
+            title: '学习路径',
+            items: [
+              '从布局与主题开始，练习拆解组件。',
+              '完成一个小页面后，复盘抽象可复用样式。',
+            ],
+          ),
         ],
       ),
     );
